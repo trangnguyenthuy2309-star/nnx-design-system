@@ -1,0 +1,13 @@
+<!-- @dsCard group="Display" height=150 subtitle="green, gold and onBrand tones" -->
+<div id="root" style="padding:24px"></div>
+<script>
+const h = React.createElement;
+const { Stat, Card } = window.DesignSystem_eb0806;
+const lbl = (t) => h("div", { style: { font: "600 11px/1 var(--font-brand)", color: "var(--text-muted)", textTransform: "uppercase", letterSpacing: "var(--ls-caps)", margin: "0 0 10px" } }, t);
+const row = (kids, st) => h("div", { style: Object.assign({ display: "flex", gap: "12px", alignItems: "center", flexWrap: "wrap", marginBottom: "20px" }, st || {}) }, kids);
+ReactDOM.createRoot(document.getElementById("root")).render(h("div", { style: { display: "flex", gap: "48px", alignItems: "center", flexWrap: "wrap" } },
+  h(Stat, { value: "60'", label: "Bồi thường" }),
+  h(Stat, { value: "100%", label: "Online", tone: "gold" }),
+  h(Card, { tone: "deep", padding: "md" }, h(Stat, { value: "24h", label: "Xử lý hồ sơ", tone: "onBrand", align: "center" }))
+));
+</script>

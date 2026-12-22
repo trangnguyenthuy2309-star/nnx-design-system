@@ -1,0 +1,13 @@
+<!-- @dsCard group="Brand" height=200 subtitle="dark on light, light on green" -->
+<div id="root" style="padding:24px"></div>
+<script>
+const h = React.createElement;
+const { Logo } = window.DesignSystem_eb0806;
+const lbl = (t) => h("div", { style: { font: "600 11px/1 var(--font-brand)", color: "var(--text-muted)", textTransform: "uppercase", letterSpacing: "var(--ls-caps)", margin: "0 0 10px" } }, t);
+const row = (kids, st) => h("div", { style: Object.assign({ display: "flex", gap: "12px", alignItems: "center", flexWrap: "wrap", marginBottom: "20px" }, st || {}) }, kids);
+const box = (bg, kids, border) => h("div", { style: { flex: 1, background: bg, border: border || "none", borderRadius: "var(--radius-md)", padding: "24px", display: "flex", justifyContent: "center" } }, kids);
+ReactDOM.createRoot(document.getElementById("root")).render(h("div", { style: { display: "flex", gap: "16px" } },
+  box("var(--surface-page)", h(Logo, { variant: "dark", height: 56, src: "../../assets/logos/nnx-logo-dark-transparent.png" }), "1px solid var(--border-subtle)"),
+  box("var(--nnx-green)", h(Logo, { variant: "light", height: 56, src: "../../assets/logos/nnx-logo-light.png" }))
+));
+</script>

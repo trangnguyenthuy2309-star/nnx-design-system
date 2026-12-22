@@ -1,0 +1,17 @@
+<!-- @dsCard group="Surfaces" height=300 subtitle="plain, soft, brand, deep tones" -->
+<div id="root" style="padding:24px"></div>
+<script>
+const h = React.createElement;
+const { Card, Button } = window.DesignSystem_eb0806;
+const lbl = (t) => h("div", { style: { font: "600 11px/1 var(--font-brand)", color: "var(--text-muted)", textTransform: "uppercase", letterSpacing: "var(--ls-caps)", margin: "0 0 10px" } }, t);
+const row = (kids, st) => h("div", { style: Object.assign({ display: "flex", gap: "12px", alignItems: "center", flexWrap: "wrap", marginBottom: "20px" }, st || {}) }, kids);
+const tones = ["plain", "soft", "brand", "deep"];
+ReactDOM.createRoot(document.getElementById("root")).render(h("div", null,
+  lbl("Tones"),
+  h("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px" } }, tones.map((t) => h(Card, { key: t, tone: t, elevation: t === "plain" ? "md" : "none", padding: "md" },
+    h("h3", { style: { margin: "0 0 8px", color: "inherit", fontSize: "var(--fs-h4)" } }, "Bảo hiểm xe máy"),
+    h("p", { style: { margin: "0 0 16px", fontSize: "var(--fs-body-sm)" } }, "Bồi thường nhanh trong 60 phút, 100% online."),
+    h(Button, { variant: t === "plain" || t === "soft" ? "cta" : "primary", size: "sm" }, "Mua ngay")
+  )))
+));
+</script>

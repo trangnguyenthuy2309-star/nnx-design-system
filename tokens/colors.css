@@ -1,0 +1,81 @@
+/* ============================================================
+   NNX INSURANCE — COLOR TOKENS
+   Official brand palette. Use these hex values exactly.
+   60 / 30 / 10 rule: Green 60%, White 30%, Gold accent 10%.
+   ============================================================ */
+:root {
+  /* ---- Brand core (raw) ---- */
+  --nnx-green:        #2EBE4B; /* PRIMARY 60% — fresh leaf green, main bg */
+  --nnx-green-deep:   #1A9E35; /* DARK GREEN — headers, gradients, text on light */
+  --nnx-green-light:  #8BC34A; /* LIGHT GREEN — super graphic, soft accents */
+  --nnx-white:        #ffffff; /* WHITE 30% — clean surfaces, text-heavy areas */
+  --nnx-gold:         #F5A623; /* ACCENT 10% — CTA, key titles, the logo "X" */
+  --nnx-ink:          #2B2B2B; /* near-black body text on white */
+
+  /* ---- Green scale (derived, harmonious) ---- */
+  --green-700: #157A29;
+  --green-600: #1A9E35;
+  --green-500: #2EBE4B;
+  --green-400: #54CE6C;
+  --green-300: #8BC34A;
+  --green-200: #BDE3A8;
+  --green-100: #E4F4E0;
+  --green-050: #F2FAEF;
+
+  /* ---- Gold scale ---- */
+  --gold-600: #D98A0E;
+  --gold-500: #F5A623;
+  --gold-400: #F8B84E;
+  --gold-200: #FBD79A;
+  --gold-100: #FDEFD4;
+
+  /* ---- Neutral / grey scale ---- */
+  --grey-900: #1F2421;
+  --grey-700: #444B47;
+  --grey-500: #6E7873; /* logo wordmark grey "INSURANCE" */
+  --grey-400: #9AA39E;
+  --grey-300: #C7CDC9;
+  --grey-200: #E3E7E4;
+  --grey-100: #F1F3F1;
+  --grey-050: #F8FAF9;
+
+  /* ---- Semantic / functional ---- */
+  --success: #2EBE4B;
+  --warning: #F5A623;
+  --danger:  #E5484D;
+  --info:    #1A9E35;
+
+  /* ============================================================
+     SEMANTIC ALIASES — prefer these in components & layouts
+     ============================================================ */
+  --surface-page:      var(--nnx-white);
+  --surface-card:      var(--nnx-white);
+  --surface-muted:     var(--grey-050);
+  --surface-sunken:    var(--green-050);
+  --surface-brand:     var(--nnx-green);   /* full green hero / banner */
+  --surface-brand-deep:var(--nnx-green-deep);
+  --surface-inverse:   var(--nnx-green-deep);
+
+  --text-strong:   var(--grey-900);
+  --text-body:     var(--grey-700);
+  --text-muted:    var(--grey-500);
+  --text-on-brand: var(--nnx-white);       /* white text on green */
+  --text-heading-on-light: var(--nnx-green-deep); /* dark green headings on white */
+  --text-accent:   var(--gold-600);        /* gold text — NEVER on white (low contrast) */
+
+  --border-subtle: var(--grey-200);
+  --border-strong: var(--grey-300);
+  --border-brand:  var(--nnx-green);
+
+  --cta-bg:        var(--nnx-gold);        /* primary CTA fill */
+  --cta-text:      var(--grey-900);        /* dark text on gold for contrast */
+  --link:          var(--nnx-green-deep);
+
+  /* Super graphic tint (multiply over surface, use with opacity) */
+  --supergraphic-on-dark:  var(--nnx-green-light);
+  --supergraphic-on-light: var(--nnx-green);
+
+  /* Brand gradient — corner sweep used on heroes & covers */
+  --gradient-brand: linear-gradient(135deg, #1A9E35 0%, #2EBE4B 55%, #54CE6C 100%); /* @kind color */
+  --gradient-corner: linear-gradient(120deg, #2EBE4B 0%, #8BC34A 100%); /* @kind color */
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="Social Post — Infographic" description="NNX infographic post: green header, white card, 3 list items, callout. Ratio 1:1 / 4:5 / 9:16." -->
+<helmet>
+<script src="../_shared/ds-base.js"></script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>
+  (function () {
+    var n = 0;
+    var t = setInterval(function () {
+      if (window.lucide) { window.lucide.createIcons(); }
+      if (++n > 40) clearInterval(t);
+    }, 200);
+  })();
+</script>
+</helmet>
+
+<div ref="{{ rootRef }}" style="width:1080px;height:1080px;box-sizing:border-box;position:relative;overflow:hidden;background:linear-gradient(135deg,#1A9E35 0%,#2EBE4B 55%,#54CE6C 100%);font-family:'SVN-Gilroy','Montserrat',sans-serif;padding:56px 56px 56px;display:flex;flex-direction:column;">
+
+  <img src="../../assets/brand/super-graphic-x-lightgreen.png" alt="" aria-hidden="true" style="position:absolute;bottom:-90px;right:-90px;width:420px;opacity:0.16;pointer-events:none;" />
+
+  <!-- Header -->
+  <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:30px;position:relative;z-index:2;">
+    <div>
+      <div style="color:#F5A623;font-weight:700;font-size:22px;letter-spacing:0.04em;margin-bottom:6px;">Kiến thức bảo hiểm</div>
+      <div style="color:#ffffff;font-weight:800;font-size:46px;letter-spacing:-0.01em;line-height:1;white-space:nowrap;">BẢO HIỂM CƠ BẢN</div>
+    </div>
+    <img src="../../assets/logos/nnx-logo-light.png" alt="NNX Insurance" style="height:54px;width:auto;" />
+  </div>
+
+  <!-- White content card -->
+  <div style="background:#ffffff;border-radius:32px;padding:44px;flex:1;box-shadow:0 16px 40px rgba(26,158,53,0.14);position:relative;z-index:2;display:flex;flex-direction:column;">
+
+    <h1 style="font-size:46px;font-weight:800;margin:0 0 18px;line-height:1.05;letter-spacing:-0.01em;color:#1F2421;"><span style="color:#2EBE4B;">3 NHÓM BẢO HIỂM</span> bạn nên có</h1>
+
+    <p style="font-size:23px;color:#444B47;margin:0 0 26px;line-height:1.45;max-width:880px;">Bảo hiểm không hề phức tạp — chỉ cần hiểu 3 nhóm này là bạn đã bảo vệ được điều quan trọng nhất.</p>
+
+    <div style="display:flex;flex-direction:column;gap:16px;flex:1;">
+
+      <div style="display:flex;gap:22px;align-items:center;border:2px solid #E4F4E0;background:#F2FAEF;border-radius:22px;padding:22px 26px;">
+        <div style="width:78px;height:78px;flex:none;border-radius:18px;background:#2EBE4B;display:flex;align-items:center;justify-content:center;"><i data-lucide="bike" style="width:40px;height:40px;color:#ffffff;"></i></div>
+        <div>
+          <h3 style="color:#1A9E35;font-size:28px;font-weight:800;margin:0 0 4px;text-transform:uppercase;letter-spacing:0.01em;">Bảo hiểm tài sản</h3>
+          <p style="color:#444B47;font-size:21px;margin:0;line-height:1.4;">Xe máy, ô tô, nhà ở — đền bù khi tai nạn, cháy nổ, mất cắp.</p>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:22px;align-items:center;border:2px solid #E4F4E0;background:#F2FAEF;border-radius:22px;padding:22px 26px;">
+        <div style="width:78px;height:78px;flex:none;border-radius:18px;background:#2EBE4B;display:flex;align-items:center;justify-content:center;"><i data-lucide="heart-pulse" style="width:40px;height:40px;color:#ffffff;"></i></div>
+        <div>
+          <h3 style="color:#1A9E35;font-size:28px;font-weight:800;margin:0 0 4px;text-transform:uppercase;letter-spacing:0.01em;">Bảo hiểm sức khỏe</h3>
+          <p style="color:#444B47;font-size:21px;margin:0;line-height:1.4;">Chi trả viện phí, tai nạn, chăm sóc y tế cho cả gia đình.</p>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:22px;align-items:center;border:2px solid #E4F4E0;background:#F2FAEF;border-radius:22px;padding:22px 26px;">
+        <div style="width:78px;height:78px;flex:none;border-radius:18px;background:#2EBE4B;display:flex;align-items:center;justify-content:center;"><i data-lucide="shield-check" style="width:40px;height:40px;color:#ffffff;"></i></div>
+        <div>
+          <h3 style="color:#1A9E35;font-size:28px;font-weight:800;margin:0 0 4px;text-transform:uppercase;letter-spacing:0.01em;">Bảo hiểm trách nhiệm</h3>
+          <p style="color:#444B47;font-size:21px;margin:0;line-height:1.4;">Bảo vệ bạn trước rủi ro pháp lý và bồi thường cho bên thứ ba.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Callout -->
+    <div style="margin-top:18px;background:#1A9E35;border-radius:22px;padding:24px 30px;color:#ffffff;font-size:24px;font-weight:600;line-height:1.4;display:flex;gap:14px;align-items:flex-start;">
+      <i data-lucide="lightbulb" style="width:30px;height:30px;color:#F5A623;flex:none;"></i>
+      <span>Mua online trong <b style="color:#F5A623;">2 phút</b>, bồi thường chỉ <b style="color:#F5A623;">60 phút</b> — 100% qua app NNX.</span>
+    </div>
+
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1080,&quot;height&quot;:1080},&quot;ratio&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;1:1&quot;,&quot;4:5&quot;,&quot;9:16&quot;],&quot;default&quot;:&quot;1:1&quot;,&quot;tsType&quot;:&quot;'1:1' | '4:5' | '9:16'&quot;}}">
+class Component extends DCLogic {
+  rootRef = React.createRef();
+  bodyRef = React.createRef();
+  componentDidMount() { this.apply(); }
+  componentDidUpdate() { this.apply(); }
+  apply() {
+    const r = this.props.ratio ?? '1:1';
+    const el = this.rootRef.current;
+    if (el) {
+      el.style.height = (r === '9:16' ? 1920 : r === '4:5' ? 1350 : 1080) + 'px';
+      el.style.paddingTop = (r === '9:16' ? 180 : 56) + 'px';
+    }
+    const b = this.bodyRef.current;
+    if (b) b.style.flexDirection = r === '1:1' ? 'row' : 'column';
+  }
+  renderVals() { return { rootRef: this.rootRef, bodyRef: this.bodyRef }; }
+}
+</script>
+</body>
+</html>

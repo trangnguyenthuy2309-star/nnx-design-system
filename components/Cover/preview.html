@@ -1,0 +1,20 @@
+<!-- @dsCard height=288 -->
+<div id="root" style="position:relative;width:960px;height:288px;background:var(--nnx-white);overflow:hidden">
+<!-- derivation
+blocks: nnx-gold 112x96, nnx-green-deep 160x112, green-100 112x80 (sides in multiples of 16, space-4 gaps), bleeding off the right edge; the green is carried by the pattern itself
+arrangement: the pattern fills the left of the right zone and the blocks sit in its empty right half, stepped down
+pattern: the brand's own X-cluster pattern (assets/brand/pattern-x-cluster.png, supplied by NNX, never redrawn): the logo X repeated, large to small, in the green gradient
+steps and radii: space-4 gaps, radius-lg corners on blocks
+-->
+<svg viewBox="0 0 480 288" width="480" height="288" style="position:absolute;left:480px;top:0" aria-hidden="true">
+<style>.deep{fill:var(--nnx-green-deep)}.gold{fill:var(--nnx-gold)}.tint{fill:var(--green-100)}.blk{rx:var(--radius-lg)}</style>
+<image href="../../assets/brand/pattern-x-cluster.png" x="16" y="-8" width="400" height="302" preserveAspectRatio="xMinYMin meet"/>
+<rect class="blk gold" x="368" y="16" width="112" height="96"/>
+<rect class="blk deep" x="320" y="128" width="160" height="112"/>
+<rect class="blk tint" x="368" y="256" width="112" height="80"/>
+</svg>
+<div style="position:absolute;left:40px;bottom:32px;width:440px">
+<div style="font:800 68px/.95 var(--font-display);letter-spacing:var(--ls-tight);color:var(--grey-900)">NNX<br>INSURANCE</div>
+<div style="font:500 14px/1.4 var(--font-body);color:var(--text-muted);margin-top:12px">Hệ thống phân phối bảo hiểm toàn quốc</div>
+</div>
+</div>
