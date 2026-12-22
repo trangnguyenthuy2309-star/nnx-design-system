@@ -1,0 +1,302 @@
+/* Design SystemNNX — generated from tokens.json */
+:root, [data-theme="light"] {
+  --nnx-green: #2ebe4b; /* Primary brand surface (60%): hero and banner fill, solid buttons, borders. Text on it: nnx-white or nnx-gold. */
+  --nnx-green-deep: #1a9e35; /* Dark green for headings, links and outline buttons on white and green-050. On nnx-white it measures 3.5:1 (see text-heading-on-light). */
+  --nnx-green-light: #8bc34a; /* Light green for the Super Graphic on dark green and for soft accents. */
+  --nnx-white: #ffffff; /* Clean surface (30%): page, cards, text-heavy areas. Also text on green. */
+  --nnx-gold: #f5a623; /* Accent (10%): CTA fill, key titles on green, the X in the logo. Not for text on white. */
+  --nnx-ink: #2b2b2b; /* Near-black body text on white. */
+  --green-700: #157a29; /* Green scale step. Darkest green. */
+  --green-600: #1a9e35; /* Green scale step. Tints and accents. */
+  --green-500: #2ebe4b; /* Green scale step. Tints and accents. */
+  --green-400: #54ce6c; /* Green scale step. Tints and accents. */
+  --green-300: #8bc34a; /* Green scale step. Tints and accents. */
+  --green-200: #bde3a8; /* Green scale step. Tints and accents. */
+  --green-100: #e4f4e0; /* Green scale step. Soft card border and badge tint. */
+  --green-050: #f2faef; /* Green scale step. Faintest green, soft card fill. */
+  --gold-600: #d98a0e; /* Gold scale step. Darkest gold, the only gold allowed as text (text-accent). */
+  --gold-500: #f5a623; /* Gold scale step. Accents and tints. */
+  --gold-400: #f8b84e; /* Gold scale step. Accents and tints. */
+  --gold-200: #fbd79a; /* Gold scale step. Accents and tints. */
+  --gold-100: #fdefd4; /* Gold scale step. Faintest gold tint. */
+  --grey-900: #1f2421; /* Neutral scale step. Darkest neutral, text-strong and cta-text. */
+  --grey-700: #444b47; /* Neutral scale step. Body text. */
+  --grey-500: #6e7873; /* Neutral scale step. Muted text and the INSURANCE wordmark grey. */
+  --grey-400: #9aa39e; /* Neutral scale step. Borders and disabled states. */
+  --grey-300: #c7cdc9; /* Neutral scale step. Borders and disabled states. */
+  --grey-200: #e3e7e4; /* Neutral scale step. Subtle borders. */
+  --grey-100: #f1f3f1; /* Neutral scale step. Light fills. */
+  --grey-050: #f8faf9; /* Neutral scale step. Lightest neutral, muted surface. */
+  --success: #2ebe4b; /* Positive state fill and icon. Pair with a word or icon, never colour alone. */
+  --warning: #f2e60e; /* Caution state fill and icon. Pair with a word or icon. */
+  --danger: #e5484d; /* Error text and borders on white (Input error state). On nnx-white it measures 3.9:1, below 4.5:1 for small error text. Source value kept exact. */
+  --info: #1a9e35; /* Informational state, same value as nnx-green-deep. */
+  --surface-page: var(--nnx-white); /* Page background. */
+  --surface-card: var(--nnx-white); /* Card background. */
+  --surface-muted: var(--grey-050); /* Muted band behind cards. */
+  --surface-sunken: var(--green-050); /* Sunken or tinted area (soft cards). */
+  --surface-brand: var(--nnx-green); /* Full green hero or banner. */
+  --surface-brand-deep: var(--nnx-green-deep); /* Deep green hero or banner. */
+  --surface-inverse: var(--nnx-green-deep); /* Inverse surface for dark sections. */
+  --text-strong: var(--grey-900); /* Strong text and labels on surface-page, surface-card and surface-muted. On nnx-white it measures 15.8:1. */
+  --text-body: var(--grey-700); /* Body copy on surface-page, surface-card and surface-muted. On nnx-white it measures 9.0:1. */
+  --text-muted: var(--grey-500); /* Captions and helper text on surface-page and surface-card. On nnx-white it measures 4.6:1. */
+  --text-on-brand: var(--nnx-white); /* White text on surface-brand and surface-brand-deep. On nnx-green it measures 2.4:1, below 4.5:1: use at 24px or larger, or bold 19px or larger. Source pair kept exact. */
+  --text-heading-on-light: var(--nnx-green-deep); /* Headings on surface-page and surface-card. On nnx-white it measures 3.5:1: passes for text 24px or larger, not for small text. Source pair kept exact. */
+  --text-accent: var(--gold-600); /* Gold text. Never on white. On nnx-white it measures 2.8:1, which is why it is banned there. */
+  --border-subtle: var(--grey-200); /* Hairline borders on white cards. */
+  --border-strong: var(--grey-300); /* Input borders on white. */
+  --border-brand: var(--nnx-green); /* Green border for outline buttons and focused inputs. */
+  --cta-bg: var(--nnx-gold); /* Primary CTA fill, once per view. */
+  --cta-text: var(--grey-900); /* Text on cta-bg. On cta-bg it measures 7.8:1. */
+  --link: #ffffff; /* Link text on surface-page and surface-card. On nnx-white it measures 3.5:1, below 4.5:1 for body-size links. Source value kept exact. */
+  --supergraphic-on-dark: var(--nnx-green-light); /* Super Graphic tint on dark green. */
+  --supergraphic-on-light: var(--nnx-green); /* Super Graphic tint on white, used at 20 to 40% opacity. */
+  --shadow-xs: 0 1px 2px rgba(26, 158, 53, 0.06); /* Hairline lift. */
+  --shadow-sm: 0 2px 8px rgba(26, 158, 53, 0.08); /* Default card elevation, green tinted. */
+  --shadow-md: 0 8px 24px rgba(26, 158, 53, 0.10); /* Raised cards. */
+  --shadow-lg: 0 16px 40px rgba(26, 158, 53, 0.14); /* Feature cards and modals. */
+  --shadow-cta: 0 8px 20px rgba(245, 166, 35, 0.30); /* Warm glow under the gold CTA. */
+  --ring-focus: 0 0 0 3px rgba(46, 190, 75, 0.35); /* Focus ring on inputs, green at 35%. */
+}
+:root {
+  --space-0: 0; /* No space. */
+  --space-1: 4px; /* 4px half-step. */
+  --space-2: 8px; /* 8px base step: icon gaps. */
+  --space-3: 12px; /* Tight gaps in rows. */
+  --space-4: 16px; /* Default gap and small card padding. */
+  --space-5: 20px; /* Roomy gaps. */
+  --space-6: 24px; /* Medium card padding. */
+  --space-8: 32px; /* Large card padding. */
+  --space-10: 40px; /* Section gaps. */
+  --space-12: 48px; /* Section padding. */
+  --space-16: 64px; /* Large section padding. */
+  --space-20: 80px; /* Hero padding. */
+  --space-24: 96px; /* Hero padding. */
+  --space-32: 128px; /* Largest vertical rhythm step. */
+  --container-sm: 640px; /* Max content width: sm. */
+  --container-md: 960px; /* Max content width: md. */
+  --container-lg: 1200px; /* Max content width: lg. */
+  --container-xl: 1320px; /* Max content width: xl. */
+  --radius-xs: 6px; /* Smallest rounding. */
+  --radius-sm: 10px; /* Small controls and tiles. */
+  --radius-md: 16px; /* Default cards and inputs. */
+  --radius-lg: 24px; /* Feature cards and modals. */
+  --radius-xl: 32px; /* Large hero cards. */
+  --radius-pill: 999px; /* Buttons, chips and badges. */
+  --radius-circle: 50%; /* Circular avatars and discs. */
+  --gradient-brand: linear-gradient(135deg, #1A9E35 0%, #2EBE4B 55%, #54CE6C 100%); /* Hero and cover background sweep, deep to fresh to light green. */
+  --gradient-corner: linear-gradient(120deg, #2EBE4B 0%, #8BC34A 100%); /* Corner accent sweep, fresh to light green. */
+  --dur-fast: 140ms; /* Hover and press transitions. */
+  --dur-base: 220ms; /* Default transitions. */
+  --dur-slow: 360ms; /* Slow, page-level transitions. */
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1); /* Gentle easing curve, no bounce. */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); /* Gentle easing curve, no bounce. */
+  --fw-light: 300; /* Weight 300. */
+  --fw-regular: 400; /* Weight 400. */
+  --fw-medium: 500; /* Weight 500. */
+  --fw-semibold: 600; /* Weight 600. */
+  --fw-bold: 700; /* Weight 700. */
+  --fw-extrabold: 800; /* Weight 800. */
+  --lh-tight: 1.05; /* Line height 1.05. */
+  --lh-snug: 1.2; /* Line height 1.2. */
+  --lh-normal: 1.5; /* Line height 1.5. */
+  --lh-relaxed: 1.65; /* Line height 1.65. */
+  --ls-tight: -0.02em; /* Letter spacing -0.02em. Display and headings. */
+  --ls-normal: 0; /* Letter spacing 0. */
+  --ls-wide: 0.04em; /* Letter spacing 0.04em. */
+  --ls-caps: 0.08em; /* Letter spacing 0.08em. Eyebrows and labels. */
+  --fs-display-2xl: 4.5rem; /* Font size 4.5rem. */
+  --fs-display-xl: 3.5rem; /* Font size 3.5rem. */
+  --fs-display-lg: 2.75rem; /* Font size 2.75rem. */
+  --fs-h1: 2.25rem; /* Font size 2.25rem. */
+  --fs-h2: 1.75rem; /* Font size 1.75rem. */
+  --fs-h3: 1.375rem; /* Font size 1.375rem. */
+  --fs-h4: 1.125rem; /* Font size 1.125rem. */
+  --fs-body-lg: 1.125rem; /* Font size 1.125rem. */
+  --fs-body: 1rem; /* Font size 1rem. */
+  --fs-body-sm: 0.875rem; /* Font size 0.875rem. */
+  --fs-caption: 0.75rem; /* Font size 0.75rem. */
+  --font-brand: "SVN-Gilroy", "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "SVN-Gilroy", "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "SVN-Gilroy", "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --text-display-2xl: 800 4.5rem/1.05 var(--font-display); /* Poster and slide cover headline, 72px. */
+  --text-display-xl: 800 3.5rem/1.05 var(--font-display); /* Large headline, 56px. */
+  --text-display-lg: 800 2.75rem/1.05 var(--font-display); /* Display headline and Stat numbers, 44px. */
+  --text-h1: 700 2.25rem/1.2 var(--font-display); /* Page title, 36px, nnx-green-deep on white. */
+  --text-h2: 700 1.75rem/1.2 var(--font-display); /* Section heading, 28px. */
+  --text-h3: 600 1.375rem/1.2 var(--font-display); /* Sub-heading, 22px. */
+  --text-h4: 600 1.125rem/1.2 var(--font-display); /* Card heading, 18px. */
+  --text-body-lg: 400 1.125rem/1.5 var(--font-body); /* Lead paragraph, 18px. */
+  --text-body-sm: 500 0.875rem/1.5 var(--font-body); /* Secondary text, 14px. */
+  --text-caption: 300 0.75rem/1.5 var(--font-body); /* Captions and addresses, 12px, text-muted. */
+  --text-eyebrow: 700 0.75rem/1.5 var(--font-body); /* Overline label. Set in capitals (text-transform: uppercase) in nnx-green-deep on white, or nnx-gold on green. */
+}
+.display-2xl {
+  font-family: var(--font-display);
+  font-size: 4.5rem;
+  line-height: 1.05;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.display-xl {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  line-height: 1.05;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.display-lg {
+  font-family: var(--font-display);
+  font-size: 2.75rem;
+  line-height: 1.05;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.h1 {
+  font-family: var(--font-display);
+  font-size: 2.25rem;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.h2 {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.h3 {
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.h4 {
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.body-lg {
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body-sm {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.caption {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  font-weight: 300;
+  letter-spacing: 0;
+}
+.eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+@font-face {
+  font-family: "SVN-Gilroy";
+  src: url("fonts/SVN-Gilroy_Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "SVN-Gilroy";
+  src: url("fonts/SVN-Gilroy_Light_Italic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "SVN-Gilroy";
+  src: url("fonts/SVN-Gilroy_Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "SVN-Gilroy";
+  src: url("fonts/SVN-Gilroy_Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "SVN-Gilroy";
+  src: url("fonts/SVN-Gilroy_Medium_Italic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "SVN-Gilroy";
+  src: url("fonts/SVN-Gilroy_SemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "SVN-Gilroy";
+  src: url("fonts/SVN-Gilroy_SemiBold_Italic.otf") format("opentype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "SVN-Gilroy";
+  src: url("fonts/SVN-Gilroy_Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "SVN-Gilroy";
+  src: url("fonts/SVN-Gilroy_Bold_Italic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "SVN-Gilroy";
+  src: url("fonts/SVN-Gilroy_XBold.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "SVN-Gilroy";
+  src: url("fonts/SVN-Gilroy_XBold_Italic.otf") format("opentype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "SVN-Gilroy";
+  src: url("fonts/SVN-Gilroy_Heavy.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

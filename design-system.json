@@ -1,0 +1,64 @@
+{
+  "v": 3,
+  "assetGroups": {
+    "backgrounds": {
+      "files": {},
+      "name": "backgrounds",
+      "order": []
+    },
+    "brand": {
+      "files": {},
+      "name": "brand",
+      "order": []
+    },
+    "logos": {
+      "files": {},
+      "name": "logos",
+      "order": []
+    },
+    "notes": {
+      "files": {},
+      "name": "notes",
+      "order": []
+    }
+  },
+  "blobs": {},
+  "createdOnFiles": {
+    "at": "2026-11-05T08:55:21.334Z",
+    "v": 1
+  },
+  "docs": {
+    "readme": "project/README.md",
+    "sections": [
+      "project/uploads/Brochure Sức khỏe EZ247 nội dung thiết kế 12 slide.md"
+    ]
+  },
+  "groups": [
+    "backgrounds",
+    "brand",
+    "logos",
+    "notes"
+  ],
+  "lastChange": {
+    "at": "2026-12-21T04:12:00Z",
+    "by": "Trang Xinh",
+    "note": "Compacted: removed duplicate uploads, old screenshots and unused manifest",
+    "via": "Claude (Cowork)"
+  },
+  "layout": "files",
+  "libraries": [
+    {
+      "global": "React",
+      "name": "react",
+      "version": "18"
+    },
+    {
+      "global": "ReactDOM",
+      "name": "react-dom",
+      "version": "18"
+    }
+  ],
+  "namespace": "DesignSystem_eb0806",
+  "sections": {},
+  "title": "Design SystemNNX"
+}
